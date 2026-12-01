@@ -1,5 +1,13 @@
 # Changelog
 
+## [v0.5.0](https://github.com/mashiike/dbt-fusion-otel-forwarder/compare/v0.4.0...v0.5.0) - 2026-12-01
+
+- build(deps): bump google.golang.org/grpc from 1.79.1 to 1.83.1 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/58
+- build(deps): bump github.com/google/cel-go from 0.28.1 to 0.31.0 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/56
+- build(deps): bump reviewdog/action-actionlint from 1.72.0 to 1.73.0 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/55
+- build(deps): bump Songmu/tagpr from 1.17.0 to 1.20.1 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/51
+- build(deps): bump goreleaser/goreleaser-action from 7.2.2 to 7.2.3 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/45
+
 ## [v0.4.0](https://github.com/mashiike/dbt-fusion-otel-forwarder/compare/v0.3.1...v0.4.0) - 2026-06-09
 - feat(exporter): retry OTLP uploads before giving up by @mashiike in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/33
 - build(deps): bump actions/setup-go from 6.1.0 to 6.2.0 by @dependabot[bot] in https://github.com/mashiike/dbt-fusion-otel-forwarder/pull/21
